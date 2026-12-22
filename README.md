@@ -33,6 +33,14 @@ This is a functional, local-first MVP designed for operations teams and software
 
 `Upload dataset → configure rules & baseline → validate → review rejected rows → export`
 
+## Engineering review: data quality gates
+
+- Start with the fictional vendor sample; inspect the accepted/rejected partition, then add a required-field omission or duplicate identifier in a copy of the input.
+- Compare the row-level violations and reconciliation totals before and after validation; export the review evidence rather than overwriting the source.
+- Review the [analysis engine](app.py), [parsing and export helpers](common.py), [automated tests](tests/) and [computed fixture report](docs/demo-results.json). The numeric-total comparison does not replace posting or ERP acceptance checks.
+
+The browser demo is suited to rapid CSV rule review; use the local Python application for full workbook ingestion and durable history.
+
 ## Screenshots and interface
 
 The dashboard includes interactive KPIs, visual summaries, navigation, file imports, review filters, export controls and local run history. The figure above displays results calculated from the included fictional dataset.
