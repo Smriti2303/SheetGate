@@ -1,0 +1,437 @@
+{
+  "name": "vendor_master.csv",
+  "headers": [
+    "Vendor ID",
+    "Vendor Name",
+    "Credit Limit",
+    "Email",
+    "Onboarded",
+    "Region"
+  ],
+  "total": 32,
+  "accepted": 25,
+  "rejected": 7,
+  "trimmed_cells": 1,
+  "schema": {
+    "missing": [],
+    "added": []
+  },
+  "errors": [
+    {
+      "row": 3,
+      "column": "Vendor ID",
+      "rule": "unique",
+      "value": "V002",
+      "message": "Duplicate value (all occurrences flagged)."
+    },
+    {
+      "row": 28,
+      "column": "Vendor ID",
+      "rule": "unique",
+      "value": "V002",
+      "message": "Duplicate value (all occurrences flagged)."
+    },
+    {
+      "row": 29,
+      "column": "Vendor Name",
+      "rule": "required",
+      "value": "",
+      "message": "Required value is missing."
+    },
+    {
+      "row": 30,
+      "column": "Credit Limit",
+      "rule": "min",
+      "value": "-6000",
+      "message": "Value violates min 0."
+    },
+    {
+      "row": 31,
+      "column": "Email",
+      "rule": "email",
+      "value": "missing-at",
+      "message": "Invalid email format."
+    },
+    {
+      "row": 32,
+      "column": "Credit Limit",
+      "rule": "number",
+      "value": "unknown",
+      "message": "Not a finite number."
+    },
+    {
+      "row": 32,
+      "column": "Credit Limit",
+      "rule": "min",
+      "value": "unknown",
+      "message": "Not a finite number."
+    },
+    {
+      "row": 33,
+      "column": "Onboarded",
+      "rule": "date",
+      "value": "not-a-date",
+      "message": "Expected ISO date (YYYY-MM-DD)."
+    }
+  ],
+  "counts": {
+    "unique": 2,
+    "required": 1,
+    "min": 2,
+    "email": 1,
+    "number": 1,
+    "date": 1
+  },
+  "accepted_rows": [
+    {
+      "_row": 2,
+      "Vendor ID": "V001",
+      "Vendor Name": "Aster Packaging",
+      "Credit Limit": "25000",
+      "Email": "orders@aster.example",
+      "Onboarded": "2026-01-10",
+      "Region": "North"
+    },
+    {
+      "_row": 4,
+      "Vendor ID": "V003",
+      "Vendor Name": "Coral Supplies",
+      "Credit Limit": "18000",
+      "Email": "hello@coral.example",
+      "Onboarded": "2026-03-20",
+      "Region": "South"
+    },
+    {
+      "_row": 5,
+      "Vendor ID": "V004",
+      "Vendor Name": "Delta Print",
+      "Credit Limit": "12500",
+      "Email": "help@delta.example",
+      "Onboarded": "2026-05-01",
+      "Region": "North"
+    },
+    {
+      "_row": 6,
+      "Vendor ID": "V005",
+      "Vendor Name": "Elm Traders",
+      "Credit Limit": "26000",
+      "Email": "billing@elm.example",
+      "Onboarded": "2026-06-01",
+      "Region": "East"
+    },
+    {
+      "_row": 7,
+      "Vendor ID": "V006",
+      "Vendor Name": "Fox Paper",
+      "Credit Limit": "17500",
+      "Email": "orders@fox.example",
+      "Onboarded": "2026-08-01",
+      "Region": "West"
+    },
+    {
+      "_row": 8,
+      "Vendor ID": "V007",
+      "Vendor Name": "Greenleaf Ltd",
+      "Credit Limit": "5000",
+      "Email": "hello@greenleaf.example",
+      "Onboarded": "2026-09-04",
+      "Region": "North"
+    },
+    {
+      "_row": 9,
+      "Vendor ID": "V008",
+      "Vendor Name": "Harbor Services",
+      "Credit Limit": "30000",
+      "Email": "info@harbor.example",
+      "Onboarded": "2026-10-02",
+      "Region": "South"
+    },
+    {
+      "_row": 10,
+      "Vendor ID": "V009",
+      "Vendor Name": "Ivy Products",
+      "Credit Limit": "65000",
+      "Email": "orders@ivy.example",
+      "Onboarded": "2026-10-09",
+      "Region": "North"
+    },
+    {
+      "_row": 11,
+      "Vendor ID": "V010",
+      "Vendor Name": "Juniper Supply",
+      "Credit Limit": "35000",
+      "Email": "admin@juniper.example",
+      "Onboarded": "2026-11-11",
+      "Region": "East"
+    },
+    {
+      "_row": 12,
+      "Vendor ID": "V011",
+      "Vendor Name": "Kite Logistics",
+      "Credit Limit": "8000",
+      "Email": "ops@kite.example",
+      "Onboarded": "2026-11-15",
+      "Region": "West"
+    },
+    {
+      "_row": 13,
+      "Vendor ID": "V012",
+      "Vendor Name": "Luna Packaging",
+      "Credit Limit": "21000",
+      "Email": "hello@luna.example",
+      "Onboarded": "2026-11-18",
+      "Region": "North"
+    },
+    {
+      "_row": 14,
+      "Vendor ID": "V013",
+      "Vendor Name": "Maple Labels",
+      "Credit Limit": "3000",
+      "Email": "orders@maple.example",
+      "Onboarded": "2026-12-01",
+      "Region": "North"
+    },
+    {
+      "_row": 15,
+      "Vendor ID": "V014",
+      "Vendor Name": "Nova Materials",
+      "Credit Limit": "9400",
+      "Email": "service@nova.example",
+      "Onboarded": "2026-12-03",
+      "Region": "South"
+    },
+    {
+      "_row": 16,
+      "Vendor ID": "V015",
+      "Vendor Name": "Oak Industrial",
+      "Credit Limit": "11000",
+      "Email": "ops@oak.example",
+      "Onboarded": "2026-12-05",
+      "Region": "East"
+    },
+    {
+      "_row": 17,
+      "Vendor ID": "V016",
+      "Vendor Name": "Pine Storage",
+      "Credit Limit": "5200",
+      "Email": "admin@pine.example",
+      "Onboarded": "2026-12-06",
+      "Region": "North"
+    },
+    {
+      "_row": 18,
+      "Vendor ID": "V017",
+      "Vendor Name": "Quartz Tech",
+      "Credit Limit": "7500",
+      "Email": "ops@quartz.example",
+      "Onboarded": "2026-12-07",
+      "Region": "West"
+    },
+    {
+      "_row": 19,
+      "Vendor ID": "V018",
+      "Vendor Name": "River Transport",
+      "Credit Limit": "19000",
+      "Email": "ops@river.example",
+      "Onboarded": "2026-12-08",
+      "Region": "West"
+    },
+    {
+      "_row": 20,
+      "Vendor ID": "V019",
+      "Vendor Name": "Sky Components",
+      "Credit Limit": "29000",
+      "Email": "contact@sky.example",
+      "Onboarded": "2026-12-09",
+      "Region": "South"
+    },
+    {
+      "_row": 21,
+      "Vendor ID": "V020",
+      "Vendor Name": "Terra Supplies",
+      "Credit Limit": "41000",
+      "Email": "orders@terra.example",
+      "Onboarded": "2026-12-10",
+      "Region": "North"
+    },
+    {
+      "_row": 22,
+      "Vendor ID": "V021",
+      "Vendor Name": "Umber Crafts",
+      "Credit Limit": "5200",
+      "Email": "ops@umber.example",
+      "Onboarded": "2026-12-11",
+      "Region": "East"
+    },
+    {
+      "_row": 23,
+      "Vendor ID": "V022",
+      "Vendor Name": "Violet Foods",
+      "Credit Limit": "27000",
+      "Email": "admin@violet.example",
+      "Onboarded": "2026-12-12",
+      "Region": "West"
+    },
+    {
+      "_row": 24,
+      "Vendor ID": "V023",
+      "Vendor Name": "Willow Materials",
+      "Credit Limit": "6600",
+      "Email": "ops@willow.example",
+      "Onboarded": "2026-12-13",
+      "Region": "North"
+    },
+    {
+      "_row": 25,
+      "Vendor ID": "V024",
+      "Vendor Name": "Xenon Packaging",
+      "Credit Limit": "12000",
+      "Email": "orders@xenon.example",
+      "Onboarded": "2026-12-14",
+      "Region": "South"
+    },
+    {
+      "_row": 26,
+      "Vendor ID": "V025",
+      "Vendor Name": "Yarrow Paper",
+      "Credit Limit": "45000",
+      "Email": "sales@yarrow.example",
+      "Onboarded": "2026-12-15",
+      "Region": "East"
+    },
+    {
+      "_row": 27,
+      "Vendor ID": "V026",
+      "Vendor Name": "Zinnia Supply",
+      "Credit Limit": "31000",
+      "Email": "sales@zinnia.example",
+      "Onboarded": "2026-12-16",
+      "Region": "West"
+    }
+  ],
+  "rejected_rows": [
+    {
+      "_row": 3,
+      "Vendor ID": "V002",
+      "Vendor Name": "Bluebird Logistics",
+      "Credit Limit": "42000",
+      "Email": "ops@bluebird.example",
+      "Onboarded": "2026-02-13",
+      "Region": "West",
+      "_errors": "Vendor ID: Duplicate value (all occurrences flagged)."
+    },
+    {
+      "_row": 28,
+      "Vendor ID": "V002",
+      "Vendor Name": "Duplicate Example",
+      "Credit Limit": "20000",
+      "Email": "dup@sample.example",
+      "Onboarded": "2026-12-17",
+      "Region": "North",
+      "_errors": "Vendor ID: Duplicate value (all occurrences flagged)."
+    },
+    {
+      "_row": 29,
+      "Vendor ID": "V027",
+      "Vendor Name": "",
+      "Credit Limit": "4000",
+      "Email": "ops@sample.example",
+      "Onboarded": "2026-12-17",
+      "Region": "North",
+      "_errors": "Vendor Name: Required value is missing."
+    },
+    {
+      "_row": 30,
+      "Vendor ID": "V028",
+      "Vendor Name": "Invalid Limit",
+      "Credit Limit": "-6000",
+      "Email": "ops@sample.example",
+      "Onboarded": "2026-12-17",
+      "Region": "East",
+      "_errors": "Credit Limit: Value violates min 0."
+    },
+    {
+      "_row": 31,
+      "Vendor ID": "V029",
+      "Vendor Name": "Wrong Email",
+      "Credit Limit": "750",
+      "Email": "missing-at",
+      "Onboarded": "2026-12-18",
+      "Region": "West",
+      "_errors": "Email: Invalid email format."
+    },
+    {
+      "_row": 32,
+      "Vendor ID": "V030",
+      "Vendor Name": "Unparsed Amount",
+      "Credit Limit": "unknown",
+      "Email": "ops@sample.example",
+      "Onboarded": "2026-12-19",
+      "Region": "North",
+      "_errors": "Credit Limit: Not a finite number.; Credit Limit: Not a finite number."
+    },
+    {
+      "_row": 33,
+      "Vendor ID": "V031",
+      "Vendor Name": "Wrong Date",
+      "Credit Limit": "200",
+      "Email": "ops@sample.example",
+      "Onboarded": "not-a-date",
+      "Region": "South",
+      "_errors": "Onboarded: Expected ISO date (YYYY-MM-DD)."
+    }
+  ],
+  "totals": {
+    "column": "Credit Limit",
+    "input": {
+      "sum": "575850",
+      "numeric": 31,
+      "non_numeric": 1
+    },
+    "accepted": {
+      "sum": "514900",
+      "numeric": 25,
+      "non_numeric": 0
+    },
+    "rejected": {
+      "sum": "60950",
+      "numeric": 6,
+      "non_numeric": 1
+    },
+    "balanced": true
+  },
+  "ready": false,
+  "rules": [
+    {
+      "column": "Vendor ID",
+      "kind": "required"
+    },
+    {
+      "column": "Vendor ID",
+      "kind": "unique"
+    },
+    {
+      "column": "Vendor Name",
+      "kind": "required"
+    },
+    {
+      "column": "Credit Limit",
+      "kind": "number"
+    },
+    {
+      "column": "Credit Limit",
+      "kind": "min",
+      "value": "0"
+    },
+    {
+      "column": "Email",
+      "kind": "email"
+    },
+    {
+      "column": "Onboarded",
+      "kind": "date"
+    }
+  ],
+  "id": "8037d11270594a27",
+  "created": "2026-12-22T09:30:31+00:00"
+}

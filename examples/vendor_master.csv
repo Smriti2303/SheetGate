@@ -1,0 +1,33 @@
+Vendor ID,Vendor Name,Credit Limit,Email,Onboarded,Region
+V001,Aster Packaging,25000,orders@aster.example,2026-01-10,North
+V002,Bluebird Logistics,42000,ops@bluebird.example,2026-02-13,West
+V003,Coral Supplies,18000,hello@coral.example,2026-03-20,South
+V004,Delta Print,12500,help@delta.example,2026-05-01,North
+V005,Elm Traders,26000,billing@elm.example,2026-06-01,East
+V006,Fox Paper,17500,orders@fox.example,2026-08-01,West
+V007,Greenleaf Ltd,5000,hello@greenleaf.example,2026-09-04,North
+V008,Harbor Services,30000,info@harbor.example,2026-10-02,South
+V009,Ivy Products,65000,orders@ivy.example,2026-10-09,North
+V010,Juniper Supply,35000,admin@juniper.example,2026-11-11,East
+V011,Kite Logistics,8000,ops@kite.example,2026-11-15,West
+V012,Luna Packaging,21000,hello@luna.example,2026-11-18,North
+V013,Maple Labels,3000,orders@maple.example,2026-12-01,North
+V014,Nova Materials,9400,service@nova.example,2026-12-03,South
+V015,  Oak Industrial  ,11000,ops@oak.example,2026-12-05,East
+V016,Pine Storage,5200,admin@pine.example,2026-12-06,North
+V017,Quartz Tech,7500,ops@quartz.example,2026-12-07,West
+V018,River Transport,19000,ops@river.example,2026-12-08,West
+V019,Sky Components,29000,contact@sky.example,2026-12-09,South
+V020,Terra Supplies,41000,orders@terra.example,2026-12-10,North
+V021,Umber Crafts,5200,ops@umber.example,2026-12-11,East
+V022,Violet Foods,27000,admin@violet.example,2026-12-12,West
+V023,Willow Materials,6600,ops@willow.example,2026-12-13,North
+V024,Xenon Packaging,12000,orders@xenon.example,2026-12-14,South
+V025,Yarrow Paper,45000,sales@yarrow.example,2026-12-15,East
+V026,Zinnia Supply,31000,sales@zinnia.example,2026-12-16,West
+V002,Duplicate Example,20000,dup@sample.example,2026-12-17,North
+V027,,4000,ops@sample.example,2026-12-17,North
+V028,Invalid Limit,-6000,ops@sample.example,2026-12-17,East
+V029,Wrong Email,750,missing-at,2026-12-18,West
+V030,Unparsed Amount,unknown,ops@sample.example,2026-12-19,North
+V031,Wrong Date,200,ops@sample.example,not-a-date,South
